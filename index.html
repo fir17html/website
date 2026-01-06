@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLBB Skin Spin - Workshop Internal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="https://img.icons8.com/color/96/000000/sword.png" alt="MLBB Icon">
+                <h1>MLBB Skin Spin</h1>
+            </div>
+            <p class="subtitle">Workshop Internal Prototipe</p>
+        </header>
+
+        <main>
+            <div class="spin-container">
+                <div class="wheel-container">
+                    <div class="wheel" id="wheel">
+                        <!-- Segmen akan ditambahkan oleh JavaScript -->
+                    </div>
+                    <div class="spin-pointer">
+                        <i class="fas fa-caret-down"></i>
+                    </div>
+                    <div class="spin-button" id="spinButton">
+                        <i class="fas fa-redo-alt"></i>
+                        SPIN SEKARANG
+                    </div>
+                </div>
+                
+                <div class="skin-list">
+                    <h2><i class="fas fa-crown"></i> 6 Skin Mahal MLBB</h2>
+                    <ul>
+                        <li><span class="skin-name">Stun Lord - Gusion</span> <span class="skin-price">899 Diamonds</span></li>
+                        <li><span class="skin-name">Lightborn - Freya</span> <span class="skin-price">899 Diamonds</span></li>
+                        <li><span class="skin-name">Collector - Lesley</span> <span class="skin-price">899 Diamonds</span></li>
+                        <li><span class="skin-name">Legend - Granger</span> <span class="skin-price">999 Diamonds</span></li>
+                        <li><span class="skin-name">M World - Claude</span> <span class="skin-price">899 Diamonds</span></li>
+                        <li><span class="skin-name">Aspirant - Yu Zhong</span> <span class="skin-price">899 Diamonds</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gate-section">
+                <h2><i class="fas fa-key"></i> Pilih Gate Login</h2>
+                <p class="gate-instruction">Setelah spin berhenti, pilih salah satu gate di bawah ini:</p>
+                
+                <div class="gates-container">
+                    <div class="gate-card" data-gate="moonton">
+                        <div class="gate-icon moonton">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Moonton</h3>
+                    </div>
+                    
+                    <div class="gate-card" data-gate="facebook">
+                        <div class="gate-icon facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <h3>Facebook</h3>
+                    </div>
+                    
+                    <div class="gate-card" data-gate="google">
+                        <div class="gate-icon google">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h3>Google</h3>
+                    </div>
+                    
+                    <div class="gate-card" data-gate="vk">
+                        <div class="gate-icon vk">
+                            <i class="fab fa-vk"></i>
+                        </div>
+                        <h3>VK</h3>
+                    </div>
+                    
+                    <div class="gate-card" data-gate="tiktok">
+                        <div class="gate-icon tiktok">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <h3>TikTok</h3>
+                    </div>
+                </div>
+                
+                <div class="form-container" id="formContainer">
+                    <!-- Form akan muncul di sini -->
+                </div>
+                
+                <div class="status-container">
+                    <div class="status" id="statusMessage">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Klik "SPIN SEKARANG" untuk memulai!</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Prototipe ini hanya untuk workshop internal. © 2026 MLBB Spin Team</p>
+            <p class="build-info">Build: v1.0 | Native JS | Smooth Animations</p>
+        </footer>
+    </div>
+    
+    <!-- Overlay untuk form gate -->
+    <div class="overlay" id="overlay"></div>
+    
+    <script src="spin.js"></script>
+</body>
+</html>
